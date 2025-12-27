@@ -1,0 +1,32 @@
+:root{
+    --pixelsize: 5;
+}
+
+body {
+    background-color: lightblue;
+}
+
+.Character{
+    width: calc(32px * var(--pixelsize));
+    height: calc(32px * var(--pixelsize));
+    overflow: hidden;
+    margin: 10% auto;
+    
+}
+
+.character_spritesheet{
+    animation: moveSpritesheet 1s steps(8) infinite;
+    width: calc(256px * var(--pixelsize));
+    image-rendering: pixelated;
+}
+
+
+@keyframes moveSpritesheet {
+    from{
+        transform: translateX(0%);
+    }
+
+    to {
+        transform: translateX(-100%);
+    }
+}
